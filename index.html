@@ -132,7 +132,7 @@ h1{font-size:clamp(38px,4vw,52px);font-weight:780;line-height:1.13;letter-spacin
 
 .intro-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .basic-path{
-  display:grid;grid-template-columns:repeat(3,minmax(0,1fr) 24px) minmax(0,1fr);align-items:center;
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr) 24px) repeat(2,minmax(0,1fr));align-items:center;
   gap:8px;margin:0 0 17px;padding:8px;border:1px solid #dfe7da;border-radius:15px;background:#edf2ea;
 }
 .path-action{
@@ -166,7 +166,7 @@ h1{font-size:clamp(38px,4vw,52px);font-weight:780;line-height:1.13;letter-spacin
 .path-arrow::before{content:"";position:absolute;top:11px;left:5px;width:12px;border-top:1.5px solid currentColor}
 .path-arrow::after{content:"";position:absolute;top:8px;left:11px;width:6px;height:6px;border:solid currentColor;border-width:1.5px 1.5px 0 0;transform:rotate(45deg)}
 @media(max-width:900px){
-  .basic-path{grid-template-columns:repeat(3,minmax(0,1fr) 14px) minmax(0,1fr);gap:4px}
+  .basic-path{grid-template-columns:repeat(2,minmax(0,1fr) 14px) repeat(2,minmax(0,1fr));gap:4px}
   .path-action{gap:8px;padding-inline:8px}
   .path-icon{width:34px;height:34px}
   .path-icon::before{width:22px;height:22px}
@@ -181,6 +181,7 @@ h1{font-size:clamp(38px,4vw,52px);font-weight:780;line-height:1.13;letter-spacin
   .path-icon{width:29px;height:29px;border-radius:7px}
   .path-icon::before{width:20px;height:20px}
   .path-title{font-size:12px}
+  .path-game .path-title{font-size:clamp(10px,3.4vw,12px)}
   .path-description{display:none}
 }
 .lesson-panel{display:flex;flex-direction:column;gap:14px;padding:17px;border:1px solid #dfe5d8;border-radius:16px;background:#fff;min-width:0}
@@ -368,10 +369,9 @@ h1{font-size:clamp(38px,4vw,52px);font-weight:780;line-height:1.13;letter-spacin
       <span class="path-icon" aria-hidden="true"></span>
       <span class="path-text"><span class="path-title" id="quiz-open-label">识图自测</span><span class="path-description" id="quiz-open-desc">点选黑白图上的结构</span></span>
     </button>
-    <span class="path-arrow" aria-hidden="true"></span>
     <button class="path-action path-game" type="button" data-game-open aria-haspopup="dialog" aria-labelledby="path-game-label" aria-describedby="path-game-desc">
       <span class="path-icon" aria-hidden="true"></span>
-      <span class="path-text"><span class="path-title" id="path-game-label">小游戏</span><span class="path-description" id="path-game-desc">滑动切中高亮目标</span></span>
+      <span class="path-text"><span class="path-title" id="path-game-label">助学小游戏</span><span class="path-description" id="path-game-desc">滑动切中高亮目标</span></span>
     </button>
   </nav>
   <div class="workspace" id="workspace">
