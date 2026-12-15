@@ -256,13 +256,19 @@ h1{font-size:clamp(38px,4vw,52px);font-weight:780;line-height:1.13;letter-spacin
 @media(max-width:850px){.practice-head{padding-inline:10px}.practice-feedback{padding-inline:10px}}
 @media(max-width:680px){.workspace.practicing{grid-template-columns:minmax(0,1fr)}.practicing .stage{height:clamp(290px,49svh,402px)}.exercise-panel{height:clamp(400px,74svh,556px)}}
 
+.study-edition {
+  --model-background: linear-gradient(130deg, #eff4e9 0%, #fbfcf8 66%);
+}
+.study-edition main.frame { padding-bottom: 16px; }
+.study-edition .stage { background: var(--model-background); }
+.study-edition .stage-shadow { opacity: .29; }
 .study-edition .workspace.practicing {
   grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
   gap: 0;
   border: 1px solid #dfe5d8;
   border-radius: 16px;
   overflow: hidden;
-  background: linear-gradient(130deg, #eff4e9 0%, #fbfcf8 66%);
+  background: var(--model-background);
 }
 .study-edition .practice-head {
   min-height: 68px;
@@ -288,7 +294,6 @@ h1{font-size:clamp(38px,4vw,52px);font-weight:780;line-height:1.13;letter-spacin
   background: transparent;
 }
 .study-edition .practicing .stage { background: transparent; }
-.study-edition .practicing .stage-shadow { opacity: .29; }
 .study-edition .practicing .viewer-toolbar { border-color: transparent; }
 .study-edition .practicing .exercise-panel {
   height: calc(clamp(422px, calc(100svh - 299px), 620px) + 51px);
@@ -535,7 +540,6 @@ h1{font-size:clamp(38px,4vw,52px);font-weight:780;line-height:1.13;letter-spacin
       <p class="practice-feedback" id="practice-feedback" role="status"></p>
     </section>
   </div>
-  <footer class="note"><span class="note-icon" aria-hidden="true">i</span>教学示意，以成熟叶肉细胞为例。三维模型以 <a href="https://app-res.nobook.com/nb-auth/bio-player/index.html?uuid=3d-2-2eadf2ef-96bd-4c71-bffd-6dc259325962" target="_blank" rel="noopener noreferrer">NOBOOK 植物细胞</a>为基础。</footer>
 </main>
 <dialog class="practice-dialog" id="practice-report" aria-labelledby="report-title">
   <header class="dialog-heading">
